@@ -1,6 +1,8 @@
 ## 🌱 EcoTrack – Smart Waste Management & Recycling Platform
 
 local host link- http://127.0.0.1/EcoTrack/index.php
+Admin id - shariful.cse25.58@gmail.com
+password - 12121212
 
 ### Manage Waste Smartly. Recycle Responsibly. Build a Greener Future.
 
