@@ -1,5 +1,7 @@
 ## 🌱 EcoTrack – Smart Waste Management & Recycling Platform
 
+local host link- http://127.0.0.1/EcoTrack/index.php
+
 ### Manage Waste Smartly. Recycle Responsibly. Build a Greener Future.
 
 A full-stack, responsive, dynamic web application developed for a university Web Engineering course project. EcoTrack is a web-based smart waste management and recycling platform that connects citizens, waste collectors, and administrators. It streamlines waste collection requests, pickup scheduling, collector assignment, reward calculation, notifications, and analytics to promote recycling and a cleaner, sustainable environment. Built using PHP, MySQL, HTML5, CSS3, JavaScript, and Bootstrap 5, EcoTrack provides waste collection requests, collector assignments, pickup scheduling, recycling reward points, and analytical reporting.
