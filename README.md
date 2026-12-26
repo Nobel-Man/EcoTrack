@@ -1,4 +1,4 @@
-## <img width="1278" height="1230" alt="Glossy Green Recycling Leaf Emblem" src="https://github.com/user-attachments/assets/d4320f1f-161d-40bb-b520-8e8d64d30f6b" /> EcoTrack – Smart Waste Management & Recycling Platform
+## 🌱 EcoTrack – Smart Waste Management & Recycling Platform
 
 local host link- http://127.0.0.1/EcoTrack/index.php
 
